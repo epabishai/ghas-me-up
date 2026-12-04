@@ -4,6 +4,6 @@ ruby '>= 3.4', '< 4.0'
 
 gem 'addressable', '2.9.2'
 gem 'kramdown', '2.6.1'
-gem 'rack', '3.2.8'
+gem 'rack', '3.2.9'
 gem 'rake', '13.4.2'
 gem 'rexml', '3.4.4'
